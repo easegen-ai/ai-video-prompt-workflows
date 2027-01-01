@@ -171,6 +171,11 @@ Connect Cursor, Claude Code, VS Code, or Windsurf to the public, read-only **Eas
 - **GitHub Repository:** [easegen-ai/easegen-mcp](https://github.com/easegen-ai/easegen-mcp)
 - **Web Docs:** [easegen.ai/mcp](https://easegen.ai/mcp)
 
+## Translated Previews (Google Translate)
+
+- **AI Story Video Generator (Japanese):** [easegen-ai.translate.goog (JA)](https://easegen-ai.translate.goog/ai-story-video-generator?_x_tr_sl=auto&_x_tr_tl=ja&_x_tr_hl=en&_x_tr_pto=wapp)
+- **AI Story Video Generator (Spanish):** [easegen-ai.translate.goog (ES)](https://easegen-ai.translate.goog/ai-story-video-generator?_x_tr_sl=auto&_x_tr_tl=es&_x_tr_hl=en&_x_tr_pto=wapp)
+
 ## Support & License
 
 - **Contact:** [easegen.ai/contact](https://easegen.ai/contact) · `support@easegen.ai`
